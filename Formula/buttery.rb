@@ -1,7 +1,6 @@
 class Buttery < Formula
     desc "looping video editor"
     homepage "https://github.com/mcandre/buttery"
-    url "https://github.com/mcandre/buttery/archive/refs/heads/main.tar.gz"
     license "0BSD"
     head "https://github.com/mcandre/buttery.git", branch: "main"
 
