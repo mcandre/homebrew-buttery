@@ -2,7 +2,7 @@ class Buttery < Formula
     desc "looping video editor"
     homepage "https://github.com/mcandre/buttery"
     license "0BSD"
-    head "https://github.com/mcandre/buttery.git", branch: "main", using: :git
+    head "https://github.com/mcandre/buttery.git", branch: "main"
 
     depends_on "go" => :build
 
