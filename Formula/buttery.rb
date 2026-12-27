@@ -7,7 +7,7 @@ class Buttery < Formula
     depends_on "go" => :build
 
     def install
-        system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/buttery"
+        system "go", "build", *std_go_args, "./cmd/buttery"
         man1.install "man/man1/buttery.1"
     end
 
